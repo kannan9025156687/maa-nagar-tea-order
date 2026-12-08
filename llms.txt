@@ -1,0 +1,37 @@
+# maa nagar.in - Velpaari Tea Buddy
+
+> Online tea and coffee ordering website of Velpaari tea stall, Gandhi Maa Nagar, Coimbatore, Tamil Nadu, India. Free home delivery within Gandhi Maa Nagar. Cash on delivery (COD) only.
+
+## What this site is
+
+A small local ordering site where customers in Gandhi Maa Nagar, Coimbatore order hot drinks from Velpaari tea stall for delivery. Orders go directly to the shopkeeper. No app install needed; works in the browser in Tamil, English, Malayalam and Hindi.
+
+## Menu (all drinks 500 ml)
+
+- Tea - Rs 79
+- Coffee - Rs 99
+- Lemon Tea - Rs 89
+- Black Tea - Rs 79
+- Hot Milk - Rs 89
+
+## How ordering works
+
+- Pick items, then enter name, mobile number and delivery location (GPS, map pin or typed address).
+- Delivery time: as soon as possible, 30-minute slots, or next-morning pre-order between 6:30 and 8:00 AM.
+- Optional add-ons: less sugar, extra ginger, extra hot.
+- Payment: cash on delivery only.
+- Every order gets an Order ID (MN-...) which can be used to check order status on the site.
+
+## Other features
+
+- Group Order: one person shares a code/link, friends add items from their own phones, arrives as one order.
+- Refer a Friend: each customer gets a referral code (VEL-XXXX).
+- Tea Streak: order 5 days in a row, 6th tea free.
+- Customer reviews shown on the front page (approved by the shop).
+- Today's Special: occasional discounted item set by the shop.
+- Open/Closed notice: when the shop is closed, only next-morning pre-orders are taken.
+
+## Links
+
+- Website: https://kannan9025156687.github.io/maa-nagar-tea-order/
+- Sitemap: https://kannan9025156687.github.io/maa-nagar-tea-order/sitemap.xml
