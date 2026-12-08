@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kannan9025156687.github.io/maa-nagar-tea-order/sitemap.xml
